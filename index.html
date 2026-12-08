@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marti & Delfi</title>
+<!-- Fuente cursiva opcional (si no carga, se usan fuentes locales de respaldo, ver styles.css) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SECCIÓN 1: PORTADA. Fondo: assets/portada-fondo.jpg -->
+<header id="portada" class="portada">
+  <span class="flota f1" aria-hidden="true">✿</span><span class="flota f2" aria-hidden="true">♡</span>
+  <span class="flota f3" aria-hidden="true">✦</span><span class="flota f4" aria-hidden="true">❀</span>
+  <figure class="foto foto-portada-1" data-falta="assets/portada-foto-1.jpg">
+    <img src="assets/portada-foto-1.jpg" alt="Foto de Marti y Delfi (portada, izquierda)">
+  </figure>
+  <div class="portada-centro">
+    <h1 class="nombres">Marti &amp; Delfi</h1>
+    <!-- FRASE DE PORTADA (opcional): descomentá y escribí la frase de Delfi -->
+    <!-- <p class="frase-portada">AQUÍ VA LA FRASE DE PORTADA</p> -->
+    <a class="btn" href="#idiomas">Entrar</a>
+  </div>
+  <figure class="foto foto-portada-2" data-falta="assets/portada-foto-2.jpg">
+    <img src="assets/portada-foto-2.jpg" alt="Foto de Marti y Delfi (portada, derecha)">
+  </figure>
+</header>
+
+<main>
+<!-- SECCIÓN 2: AMOR EN MUCHOS IDIOMAS -->
+<section id="idiomas" class="seccion reveal">
+  <h2>Una palabra, muchos idiomas</h2>
+  <button class="btn" id="abrir-amor" type="button">Abrir sorpresa</button>
+</section>
+
+<figure class="foto foto-entre" data-falta="assets/entre-1.jpg">
+  <img src="assets/entre-1.jpg" alt="Foto de Marti y Delfi (entre secciones 1)">
+</figure>
+
+<!-- SECCIÓN 3: CARTA -->
+<section id="carta" class="seccion reveal">
+  <h2>Una carta para mi papita</h2>
+  <button class="sobre" id="sobre" type="button" aria-label="Abrir el sobre y leer la carta">
+    <span class="sobre-fondo"></span><span class="solapa"></span><span class="sello" aria-hidden="true"></span>
+  </button>
+</section>
+
+<!-- SECCIÓN 4: RAZONES (se generan desde script.js, array RAZONES) -->
+<section id="razones" class="seccion reveal">
+  <h2>Algunas de las tantas razones por las que te amo</h2>
+  <div class="razones" id="razones-lista"></div>
+</section>
+<!-- FRASES DE PELÍCULAS -->
+<section id="peliculas" class="seccion reveal">
+  <h2>Frases de películas y series</h2>
+  <div class="razones" id="peliculas-lista"></div>
+</section>
+
+<figure class="foto foto-entre" data-falta="assets/entre-2.jpg">
+  <img src="assets/entre-2.jpg" alt="Foto de Marti y Delfi (entre secciones 2)">
+</figure>
+
+<!-- SECCIÓN 5: CANCIONES (se generan desde script.js, array CANCIONES) -->
+<section id="canciones" class="seccion reveal">
+  <h2>Estas en cada cancion de amor que escucho</h2>
+  <div class="reproductor">
+    <div class="visor" id="visor" aria-live="polite">Elegí una canción</div>
+    <div class="controles">
+      <button class="btn" id="play" type="button">▶ Reproducir</button>
+      <button class="btn" id="pausa" type="button">❚❚ Pausar</button>
+    </div>
+    <div id="embed"></div>
+    <ol class="lista-canciones" id="lista-canciones"></ol>
+  </div>
+</section>
+</main>
+
+<!-- SECCIÓN 7: CIERRE -->
+<footer id="cierre" class="cierre reveal">
+  <!-- FRASE FINAL: reemplazá el texto marcado por la frase exacta de Delfi -->
+  <p class="frase-final" id="frase-final">Hay miles de sensaciones hermosas en el mundo, pero sin duda mi favorita es sentirme amada por ti</p>
+  <p class="nombres chico">Marti &amp; Delfi</p>
+</footer>
+
+<!-- Experiencia a pantalla completa: AMOR -->
+<div id="amor" class="overlay" role="dialog" aria-modal="true" aria-label="Amor en muchos idiomas" hidden>
+  <button class="btn cerrar" type="button" data-cerrar="amor">✕ Volver</button>
+  <div class="palabras" id="palabras"></div>
+</div>
+
+<!-- Vista de la carta -->
+<div id="vista-carta" class="overlay" role="dialog" aria-modal="true" aria-label="Carta" hidden>
+  <button class="btn cerrar" type="button" data-cerrar="vista-carta">✕ Volver al recorrido</button>
+  <article class="hoja">
+    <!-- CARTA: pegá acá el texto EXACTO de Delfi (un <p> por párrafo) -->
+    <p>hola amor, hoy no es un dia especial ni nada, o sea si porque me regalasta al wapeton de mandarina mi bebe lo amo es tan lindo, y no tenia otra forma de agradecerte que con un regalito, que se que no es mucho, pero sabes lo que ami me gusta hacer estas cosas, y me gusta mas hacértelas a vos. Hace mucho que no te escribia una carta, no me sentía preparada para hacerlo con todo lo que paso, pero hace mucho me venis demostrando que de verdad estás cambiando por mi y por lo nuestro, todos los dias me demostras que me amas y ahora me siento tan amada, mas que cuando estabamos juntas, de verdad estoy empezando a creer que lo nuestro puede volver a pasar, un nuevo comienzo diria yo. Solo nosotras sabemos todo lo que vivimos, sufrimos y disfrutamos en nuestra relación y incluso despues de terminar. Sos una de las personas mas importantes para mi, sin vos la mayoria del tiempo me siento deprimida, con ese vacio que solo vos podes llenar.
+Te amo demasiado mi papita, sabes que por mas cosas que pasen entre nosotras eso jamas va a cambiar. </p>
+  </article>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
